@@ -6,9 +6,8 @@ repos:
   # ../../esp-libs/<component> path dependencies, so the checkout has to sit beside
   # this repo — the same layout the Jenkinsfile arranges by cloning esp-libs next to
   # PaperClock. Without it the build stops at CMake configure with a missing
-  # component path. Shared and read-only: nothing here writes into it.
+  # component path. Read-only: nothing here writes into it.
   - url: https://github.com/pvginkel/esp-libs
-    shared: true
 
 capabilities:
   # Work here pushes to GitHub.
